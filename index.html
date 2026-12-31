@@ -83,7 +83,7 @@
           else {
             periods.push({v:y+'-1', l:y+'年前半'});
             if (y < curY || curM > 6) periods.push({v:y+'-2', l:y+'年後半'});
-            if (y < curY) periods.push({v:y+'-all', l:y+'年総合'});
+            if (y < curY || curM > 6) periods.push({v:y+'-all', l:y+'年総合'});
           }
         }
         select.innerHTML = [periods[0], ...periods.slice(1).reverse()].map(o => `<option value="${o.v}">${o.l}</option>`).join('');
